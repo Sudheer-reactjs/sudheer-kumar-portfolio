@@ -1971,12 +1971,14 @@ button {
     padding-left: 19px
   }
 
-  .nav-links, .nav-right {
+  .nav-links {
     display: none
   }
-
+.about-caption {
+    bottom: -10px;
+    max-width: 170px;
+}
   .mobile-menu {
-    display: grid;
     place-items: center;
     width: 39px;
     height: 39px;
@@ -1989,10 +1991,9 @@ button {
     display: flex;
     flex-direction: column;
     align-items: stretch;
-    padding-top: 125px;
+    padding-top: 90px;
     padding-bottom: 78px;
     min-height: unset;
-    overflow: hidden
   }
 
   .hero-copy {
@@ -2086,17 +2087,19 @@ button {
 
   .label-react {
     right: 0;
-    bottom: 7%
+    bottom: 40%
   }
-
-  .label-shopify {
-    right: 0;
-    top: 0%
-  }
+.hero-visual {
+    margin-top: 30px;
+}
+.label-shopify {
+    top: 2%;
+    right: 20%;
+}
 
   .label-figma {
     left: 0;
-    bottom: 25%
+    bottom: 35%
   }
 
   .label-seo {
