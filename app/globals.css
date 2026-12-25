@@ -2398,7 +2398,11 @@ button {
     font-size: 8px
   }
 }
-
+@media (max-width: 640px) {
+  .contact-details a:first-child {
+    grid-column: 1 / -1;
+  }
+}
 @media(max-width:390px) {
   .hero h1 {
     font-size: 51px
