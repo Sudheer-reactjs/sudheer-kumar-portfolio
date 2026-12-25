@@ -1,0 +1,12 @@
+node_modules/
+.next/
+out/
+.env*.local
+.DS_Store
+*.log
+
+AGENTS.md
+next-env.d.ts
+
+AGENTS.md
+next-env.d.ts

@@ -1,0 +1,1 @@
+Add your website screenshots in this folder. Then set the matching image property in app/page.tsx, e.g. image: '/projects/simply-amazing.webp'. Use .webp, .jpg or .png. Recommended screenshot size: 1400 x 900 px.
