@@ -926,7 +926,7 @@ button {
 
 .about h2, .section-head h2, .experience h2, .toolkit h2 {
   font-size: clamp(42px, 4.4vw, 60px);
-  line-height: 1.08;
+  line-height: 1.28;
   letter-spacing: -3px;
   margin: 23px 0
 }
