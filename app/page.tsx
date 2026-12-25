@@ -968,9 +968,9 @@ export default function Home() {
             <i /> HAVE SOMETHING IN MIND?
           </div>
           <h2>
-            Let's build
+            Let's work
             <br />
-            your next <em>website.</em>
+            <em>together.</em>
           </h2>
           <p>
             Have a project to discuss, a role to talk about, or simply want to
@@ -995,7 +995,7 @@ export default function Home() {
               rel="noreferrer"
             >
               <MessageCircle size={17} /> WhatsApp
-            </a> 
+            </a>
             <span>
               <MapPin size={17} /> Mohali, India
             </span>
@@ -1012,13 +1012,6 @@ export default function Home() {
               rel="noreferrer"
             >
               Resume <ArrowUpRight size={14} />
-            </a>
-            <a
-              href="https://www.upwork.com/freelancers/~0129e39fbd7923bfd2?mp_source=share"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Upwork profile <ArrowUpRight size={14} />
             </a>
           </div>
         </div>
