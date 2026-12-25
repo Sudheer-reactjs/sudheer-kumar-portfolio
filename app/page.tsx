@@ -20,6 +20,7 @@ import {
   ShoppingBag,
   PanelsTopLeft,
   SearchCheck,
+  MessageCircle,
 } from "lucide-react";
 
 type Category = "WordPress" | "Wix Studio" | "Shopify" | "Next.js";
@@ -239,8 +240,7 @@ const projects: Project[] = [
     category: "Next.js",
     descriptor: "Digital Platform · Next.js",
     url: "https://www.disstrikt.uk/",
-    detail:
-      "Responsive digital platform built with Next.js.",
+    detail: "Responsive digital platform built with Next.js.",
     visual: "visual-cyan",
     label: "NEXT.JS DEVELOPMENT",
     image: "/projects/disstrikt.webp",
@@ -519,7 +519,9 @@ export default function Home() {
             </span>
           </h1>
           <p className="hero-intro">
-            I am Sudheer, a web developer with 9+ years of experience and 100+ website projects. I build and redesign responsive websites and online stores with WordPress, Wix Studio, Shopify and Next.js.
+            I am Sudheer, a web developer with 9+ years of experience and 100+
+            website projects. I build and redesign responsive websites and
+            online stores with WordPress, Wix Studio, Shopify and Next.js.
           </p>
           <div className="hero-actions">
             <a className="button button-lime" href="#work">
@@ -663,13 +665,19 @@ export default function Home() {
             Good websites start with <em>good thinking.</em>
           </h2>
           <p>
-            I started web development in 2017. Since then, my work has grown from building single pages to complete websites, online stores, redesigns and ongoing website support.
+            I started web development in 2017. Since then, my work has grown
+            from building single pages to complete websites, online stores,
+            redesigns and ongoing website support.
           </p>
           <p>
-            I have worked with businesses in real estate, hospitality, healthcare, education, eCommerce and local services. On every project, I focus on a clear layout, responsive design and making the website easy for the client to update after handover.
+            I have worked with businesses in real estate, hospitality,
+            healthcare, education, eCommerce and local services. On every
+            project, I focus on a clear layout, responsive design and making the
+            website easy for the client to update after handover.
           </p>
           <p>
-            My approach is straightforward: understand the goal, keep the experience clear, and build it right.
+            My approach is straightforward: understand the goal, keep the
+            experience clear, and build it right.
           </p>
           <div className="signature-row">
             <div className="signature-avatar">S.</div>
@@ -718,8 +726,8 @@ export default function Home() {
               </h2>
             </div>
             <p>
-              Different projects need different tools. I build each website in
-              a clear and responsive way, so it is easy to use and update.
+              Different projects need different tools. I build each website in a
+              clear and responsive way, so it is easy to use and update.
             </p>
           </div>
           <div className="service-grid">
@@ -807,9 +815,7 @@ export default function Home() {
               <ProjectPlaceholder project={p} />
               <div className="project-meta">
                 <div>
-                  <span className="project-type">
-                    {p.descriptor}
-                  </span>
+                  <span className="project-type">{p.descriptor}</span>
                   <h3>{p.name}</h3>
                   <p>{p.detail}</p>
                 </div>
@@ -941,9 +947,7 @@ export default function Home() {
           <h2>
             Good work. <em>Right tools.</em>
           </h2>
-          <p>
-            I use the right platform and tools for each project.
-          </p>
+          <p>I use the right platform and tools for each project.</p>
         </div>
         <div className="tech-cloud">
           {tech.map((t, i) => (
@@ -985,6 +989,13 @@ export default function Home() {
             <a href="tel:+919736283152">
               <Phone size={17} /> +91 9736283152
             </a>
+            <a
+              href="https://wa.me/919736283152?text=Hi%20Sudheer%2C%20I%20saw%20your%20portfolio%20and%20I%20want%20to%20discuss%20a%20project."
+              target="_blank"
+              rel="noreferrer"
+            >
+              <MessageCircle size={17} /> WhatsApp
+            </a> 
             <span>
               <MapPin size={17} /> Mohali, India
             </span>
@@ -1016,7 +1027,7 @@ export default function Home() {
         <Link href="#home" className="brand">
           sudheer<span>.</span>
         </Link>
-        <span>DESIGNED & BUILT WITH CARE · 2026</span>
+        <span>DESIGNED & BUILT WITH CARE · {new Date().getFullYear()}</span>
         <a href="#home">BACK TO TOP ↑</a>
       </footer>
     </main>
