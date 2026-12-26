@@ -1906,7 +1906,10 @@ button {
     transform: translateY(0)
   }
 }
-
+section#contact h2.reveal-text em {
+    position: relative;
+    top: -30px;
+}
 @media(max-width:1000px) {
   .shell {
     width: calc(100% - 56px)
@@ -1958,6 +1961,9 @@ button {
 }
 
 @media(max-width:700px) {
+  section#contact h2.reveal-text em {
+    top: -10px;
+}
   .shell {
     width: calc(100% - 38px)
   }
