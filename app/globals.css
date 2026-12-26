@@ -1906,6 +1906,9 @@ button {
     transform: translateY(0)
   }
 }
+section#contact h2.reveal-text{
+  margin-bottom: 0;
+}
 section#contact h2.reveal-text em {
     position: relative;
     top: -30px;
